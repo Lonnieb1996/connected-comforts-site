@@ -1,0 +1,100 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book a technology support or repair appointment with Connected Comforts.">
+  <meta name="theme-color" content="#f7fbff">
+
+  <title>Book an Appointment | Connected Comforts</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M5.5 18.2 20 6l14.5 12.2v15.1a1.7 1.7 0 0 1-1.7 1.7H7.2a1.7 1.7 0 0 1-1.7-1.7V18.2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M15 35V22h10v13M12.5 16.5c2-2 4.6-3 7.5-3s5.5 1 7.5 3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Connected <b>Comforts</b></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="booking.html" class="nav-cta" aria-current="page">Book an appointment ↗</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="booking-hero">
+      <p class="eyebrow">CONNECTED COMFORTS</p>
+      <h1>Let's get you <em>connected.</em></h1>
+      <p>
+        Ready to get started? Schedule an appointment
+        for device repair, troubleshooting, or home technology support.
+      </p>
+    </section>
+
+    <section class="booking-section">
+
+      <div class="booking-heading">
+        <h2>Schedule your appointment</h2>
+        <p>
+          Select an available appointment through our
+          secure Square booking scheduler.
+        </p>
+      </div>
+
+      <div class="square-booking-embed">
+         <!-- Start Square Appointments Embed Code -->
+            <script src="https://square.site/appointments/buyer/widget/79nj5eqdql5xow/LMGFEJWBJDNWW.js"></script>
+         <!-- End Square Appointments Embed Code -->
+      </div>
+
+      <p class="booking-help">
+        Having trouble with the booking calendar?
+        <a href="https://app.squareup.com/appointments/book/79nj5eqdql5xow/LMGFEJWBJDNWW/start" target="_blank" rel="noopener noreferrer">
+          Open Square booking in a new window.
+        </a>
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">Connected <b>Comforts</b></span>
+    </a>
+
+    <p>Technology at home, made simpler.</p>
+    <span class="copyright">© <span id="year"></span> Connected Comforts</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
